@@ -1,0 +1,69 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Next.js: debug mode with local backend",
+      "type": "node",
+      "request": "launch",
+      "runtimeVersion": "22",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "outputCapture": "std",
+      "smartStep": true,
+      "skipFiles": [
+        "<node_internals>/**",
+        "${workspaceFolder}/node_modules/**",
+        "**/next/dist/**",
+        "**/.next/**/turbopack*",
+        "**/.next/**/turbopack*/**"
+      ],
+      "resolveSourceMapLocations": [
+        "${workspaceFolder}/**",
+        "!**/node_modules/next/**",
+        "!**/.next/**/turbopack*",
+        "!**/.next/**/turbopack*/**"
+      ],
+      "serverReadyAction": {
+        "action": "openExternally",
+        "killOnServerStop": true,
+        "pattern": "- Local:.+(https?://.+)",
+        "uriFormat": "%s"
+      }
+    },
+    {
+      "name": "Next.js: production mode with local backend",
+      "type": "node",
+      "request": "launch",
+      "runtimeVersion": "22",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "start"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PORT": "3001"
+      },
+      "preLaunchTask": "npm: build",
+      "smartStep": true,
+      "skipFiles": [
+        "<node_internals>/**",
+        "${workspaceFolder}/node_modules/**",
+        "**/next/dist/**",
+        "**/.next/**/turbopack*",
+        "**/.next/**/turbopack*/**"
+      ],
+      "resolveSourceMapLocations": [
+        "${workspaceFolder}/**",
+        "!**/node_modules/next/**",
+        "!**/.next/**/turbopack*",
+        "!**/.next/**/turbopack*/**"
+      ],
+      "serverReadyAction": {
+        "action": "openExternally",
+        "killOnServerStop": true,
+        "pattern": "- Local:.+(https?://.+)",
+        "uriFormat": "%s"
+      }
+    }
+  ]
+}
