@@ -23,7 +23,7 @@
     "@sentry/nextjs": "^10.68.0",
     "@supabase/ssr": "^0.12.3",
     "@supabase/supabase-js": "^2.110.8",
-    "@tanstack/react-virtual": "^3.14.8",
+    "@tanstack/react-virtual": "^3.14.9",
     "@xstate/react": "^6.1.0",
     "axios": "^1.18.1",
     "browser-image-compression": "^2.0.2",
